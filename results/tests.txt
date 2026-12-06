@@ -1,0 +1,10 @@
+test_assignments (test_dispatch.DispatchTests.test_assignments) ... ok
+test_chronology_and_position (test_dispatch.DispatchTests.test_chronology_and_position) ... ok
+test_cost (test_dispatch.DispatchTests.test_cost) ... ok
+test_dataset (test_dispatch.DispatchTests.test_dataset) ... ok
+test_reproducible (test_dispatch.DispatchTests.test_reproducible) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.188s
+
+OK

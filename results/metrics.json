@@ -1,0 +1,18 @@
+{
+  "Glouton": {
+    "appels": 10,
+    "moyenne": 12.566890761654728,
+    "maximum": 24.354101966249686,
+    "haute_priorite": 17.649185663342244,
+    "ponderee": 14.027171278846884,
+    "distance": 15.714776642118865
+  },
+  "Optimisation": {
+    "appels": 10,
+    "moyenne": 11.947542230980932,
+    "maximum": 23.121320343559642,
+    "haute_priorite": 1.875,
+    "ponderee": 8.634739251240905,
+    "distance": 13.650281539872886
+  }
+}
